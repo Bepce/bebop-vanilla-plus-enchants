@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "bebop-vanilla-plus-enchants:font/axe.png",
+      "ascent": 8,
+      "height": 16,
+      "chars": [
+        "\ue9b1"
+      ]
+    }
+  ]
+}
